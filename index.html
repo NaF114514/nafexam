@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh_cn">
+    <head>
+        <meta charset="utf-8">
+        <title>赤汇</title>
+    </head>
+    <body>
+        <script>
+            document.body.style.backgroundColor='#777788';
+            function cw(w1,w2,w3,w4){
+                let e=document.createElement('div');
+                e.textContent=w1;
+                e.className='js文字';
+                e.style.left='50%';
+                e.style.top=w2;
+                e.style.transform='translateX(-50%)';
+                e.style.fontSize=w3;
+                e.style.color=w4;
+                e.style.position='absolute';
+                document.body.appendChild(e);
+            }
+            function cb(b1,b2,b3,b4,b5,b6,bbc,bc,bb){
+                let e=document.createElement('button');
+                e.textContent=b1;
+                e.style.position='absolute';
+                e.style.left=b2;
+                e.style.transform='translateX(-50%)';
+                e.style.top=b3;
+                e.style.width=b4;
+                e.style.height=b5;
+                e.style.fontSize='20px';
+                e.style.backgroundColor='transparent';
+                e.style.border='2px solid '+bbc;
+                e.style.color=bc;
+                e.style.borderRadius=bb;
+                e.style.cursor='pointer';
+                e.onclick=function(){
+                    window.open(b6,'_blank');
+                };
+                document.body.appendChild(e);
+            }
+            cw('赤汇地铁官网','20px','30px','#eeeeff');
+            cb('主页','5%','20px','80px','30px','https://jsfiddle.net','#777788','#eeeeff','0px');
+            cb('主页','5%','20px','80px','30px','https://jsfiddle.net','#777788','#eeeeff','0px');
+        </script>
+    </body>
+</html>
